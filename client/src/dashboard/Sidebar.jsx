@@ -15,6 +15,7 @@ import {
 const navItems = [
   { icon: LayoutGrid, label: 'Dashboard', active: true },
   { icon: Package, label: 'Inventory' },
+  { icon: Package, label: 'Employees' },
   { icon: Receipt, label: 'Orders' },
   { icon: Users, label: 'Customers' },
   { icon: BarChart3, label: 'Reports' },
