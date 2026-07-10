@@ -5,6 +5,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import DashboardLayout from './dashboard/DashboardLayout'
 import AppLayout from './AppLayout'
 import AddEmployee from './dashboard/admin/AddEmployee'
+import Login from './dashboard/Login'
 
 const App = () => {
   return (
@@ -19,6 +20,8 @@ const App = () => {
           <Route path="/dashboard" element={<DashboardLayout />}>
             <Route path="addemployee" element={<AddEmployee />} />
           </Route>
+
+          <Route path='/login' element={<Login/>}/>
         </Routes>
       </BrowserRouter>
 

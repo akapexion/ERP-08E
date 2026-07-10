@@ -13,6 +13,12 @@ const AddEmployee = () => {
       const response = await axios.post("http://localhost:3000/addemployee", {
         empName, empEmail, empAge
       });
+
+      console.log(response);
+
+      setEmpName("");
+      setEmpEmail("");
+      setEmpAge("");
     }
     catch(err){
       console.log(err);

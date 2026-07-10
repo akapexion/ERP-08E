@@ -11,6 +11,7 @@ import {
   ChevronLeft,
   ChevronRight,
 } from 'lucide-react'
+import { Link } from 'react-router-dom'
 
 const navItems = [
   { icon: LayoutGrid, label: 'Dashboard', active: true },
@@ -65,31 +66,15 @@ const Sidebar = () => {
 
       {/* Nav Items */}
       <nav className="flex-1 py-4 flex flex-col gap-1 px-2 overflow-y-auto">
-        {navItems.map(({ icon: Icon, label }) => {
-          const isActive = active === label
-          return (
-            <button
-              key={label}
-              onClick={() => setActive(label)}
-              className={`
-                flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all duration-200 w-full text-left
-                ${isActive
-                  ? 'text-white'
-                  : 'text-white text-opacity-50 hover:text-opacity-80 hover:bg-white hover:bg-opacity-5'
-                }
-              `}
-              style={isActive ? {
-                background: 'rgba(99, 102, 241, 0.35)',
-                boxShadow: '0 0 12px rgba(99, 102, 241, 0.3)',
-                border: '1px solid rgba(99, 102, 241, 0.4)',
-              } : {}}
-              title={collapsed ? label : undefined}
-            >
-              <Icon size={18} className="flex-shrink-0" strokeWidth={2} />
-              {!collapsed && <span className="font-medium">{label}</span>}
-            </button>
-          )
-        })}
+        <button className="
+                flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all duration-200 w-full text-left">
+          <Link to="/employees">  Employees </Link>
+        </button>
+
+        <button className="
+                flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all duration-200 w-full text-left">
+          <Link to="addemployee"> Add Employee </Link>
+        </button>
       </nav>
 
       {/* User Profile */}
