@@ -4,5 +4,6 @@ import employeeController from '../controllers/employeeController.js';
 const employeeRoute = express.Router();
 
 employeeRoute.post("/addemployee", employeeController.addEmployee);
+employeeRoute.get("/getemployees", employeeController.getEmployees);
 
 export default employeeRoute;

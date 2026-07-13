@@ -11,7 +11,15 @@ const employeeController = {
         catch(err){
             console.log(err);
         }
-        
+    },
+    getEmployees : async (req, res) => {
+        try {
+            const employees = await employee.find();
+            res.send({message : "Data Fetched Successfully", employees});
+        }
+        catch(err){
+            console.log(err);
+        }
     }
 }
 

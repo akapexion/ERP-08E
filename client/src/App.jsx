@@ -6,6 +6,7 @@ import DashboardLayout from './dashboard/DashboardLayout'
 import AppLayout from './AppLayout'
 import AddEmployee from './dashboard/admin/AddEmployee'
 import Login from './dashboard/Login'
+import Employees from './dashboard/admin/Employees'
 
 const App = () => {
   return (
@@ -19,6 +20,7 @@ const App = () => {
           </Route>
           <Route path="/dashboard" element={<DashboardLayout />}>
             <Route path="addemployee" element={<AddEmployee />} />
+            <Route path="employees" element={<Employees />} />
           </Route>
 
           <Route path='/login' element={<Login/>}/>

@@ -68,7 +68,7 @@ const Sidebar = () => {
       <nav className="flex-1 py-4 flex flex-col gap-1 px-2 overflow-y-auto">
         <button className="
                 flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all duration-200 w-full text-left">
-          <Link to="/employees">  Employees </Link>
+          <Link to="employees">  Employees </Link>
         </button>
 
         <button className="
