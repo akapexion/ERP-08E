@@ -21,7 +21,17 @@ const Employees = () => {
 
     useEffect(() => {
         fetchEmployees();
-    }, [])
+    }, []);
+
+    const handleDelete = async (id) => {
+        try {
+            const response = await axios.delete(`http://localhost:3000/deleteemployee/${id}`);
+            console.log(response);
+        }
+        catch(err){
+            console.log(err);
+        }
+    }
 
 
     return (
@@ -48,7 +58,7 @@ const Employees = () => {
                             <td>{e.employee_age}</td>
                             <td>
                                 <button className="btn btn-active btn-info">Edit</button>
-                                <button className="btn btn-active btn-error">Delete</button>
+                                <button className="btn btn-active btn-error" onClick={() => handleDelete(e._id)}>Delete</button>
                             </td>
                         </tr>
                         ))}

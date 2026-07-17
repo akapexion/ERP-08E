@@ -20,6 +20,15 @@ const employeeController = {
         catch(err){
             console.log(err);
         }
+    },
+    deleteEmployee : async (req, res) => {
+        try{
+            await employee.deleteOne({_id : req.params.id});
+            res.send({message : "Employee deleted successfully"});
+        }
+        catch(err){
+            console.log(err);
+        }
     }
 }
 
